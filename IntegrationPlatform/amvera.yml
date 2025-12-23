@@ -1,0 +1,9 @@
+meta:
+  name: ocr-integration
+  toolchain:
+    name: dotnet
+    version: 10.0 
+build:
+  publishPath: publish
+run:
+  command: dotnet integrationPlatform.dll
