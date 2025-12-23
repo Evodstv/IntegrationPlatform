@@ -1,9 +1,12 @@
 meta:
-  name: ocr-integration
+  environment: csharp
   toolchain:
     name: dotnet
-    version: 10.0 
+    version: "10.0"
 build:
-  publishPath: publish
+  publishPath: publish 
 run:
-  command: dotnet integrationPlatform.dll
+  persistenceMount: /data
+  containerPort: "80"
+
+  command: dotnet MyProject.dll
