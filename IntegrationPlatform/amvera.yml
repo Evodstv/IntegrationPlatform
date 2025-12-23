@@ -4,9 +4,9 @@ meta:
     name: dotnet
     version: "10.0"
 build:
-  publishPath: publish 
+  publishPath: publish
 run:
   persistenceMount: /data
   containerPort: "80"
 
-  command: dotnet MyProject.dll
+  command: dotnet IntegrationPlatform.dll
